@@ -1,0 +1,7 @@
+venv/
+syntext_env/
+dist/
+build/
+__pycache__/
+*.spec
+.env
